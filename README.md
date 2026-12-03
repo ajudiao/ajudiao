@@ -43,6 +43,13 @@ Tenho experiência no desenvolvimento de interfaces intuitivas e sistemas web es
 
 📂 [Repositório](https://github.com/ajudiao/website-cfitel)
 
+
+### **2. MwangoleShop**
+
+> MwangoleShop é uma aplicação de e-commerce moderna, construída para oferecer uma experiência completa de compra, desde a navegação pelos produtos até o checkout, rastreamento de pedidos e gestão de entregas.
+
+📂 [Repositório]([https://github.com/ajudiao/website-cfitel](https://github.com/ajudiao/MwangoleShop))
+
 ---
 
 ## 📫 Contato
